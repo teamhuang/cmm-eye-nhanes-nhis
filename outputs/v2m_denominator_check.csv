@@ -1,0 +1,5 @@
+step,n
+interviewed aged 40+,7081
+examined (RIDSTATR==2 & WTMEC2YR>0),6797
+examined by cycle 2005-06,2934
+examined by cycle 2007-08,3863

@@ -1,31 +1,31 @@
 # STROBE Checklist — Cross-Sectional Study
 
-**Manuscript:** Cardiometabolic multimorbidity and age-related eye disease: cross-sectional analyses of two US national surveys.
-**Journal:** Scientific Reports. Item numbers and titles follow the official STROBE Statement checklist (von Elm 2007) 【16】. Locations refer to `眼科2.md`; supporting diagnostics in `Supplementary_audit.md`.
+**Manuscript:** Cardiometabolic Multimorbidity Composition and History of Cataract Surgery: A Cross-Sectional Analysis of Two Nationally Representative US Surveys.
+**Journal:** British Journal of Ophthalmology. Item numbers and titles follow the STROBE Statement (von Elm 2007). Locations refer to `眼科2_BJO_main.md`; expanded methods and secondary results are in `Supplementary_Information_BJO.md`.
 
 | Item | STROBE topic | Recommendation (abridged) | Where reported |
 |---|---|---|---|
-| **1** | Title and abstract | Study design; balanced abstract | Title ("cross-sectional analyses"); Abstract (unstructured, ≤200 words) |
-| **2** | Background/rationale | Context and rationale | Introduction ¶1–2 |
+| **1** | Title and abstract | Study design; balanced abstract | Title ("cross-sectional analysis"); structured abstract (248 words) |
+| **2** | Background/rationale | Context and rationale | Introduction ¶1–3 |
 | **3** | Objectives | Specific objectives / hypotheses | Introduction ¶4 |
-| **4** | Study design | Key design elements | Methods 2.1, 2.6 (cross-sectional analysis of two complex-survey samples) |
-| **5** | Setting | Locations, dates, eligibility | Methods 2.1 (NHANES 2005–2008; NHIS 2023; ≥ 40 y); Data availability |
-| **6** | Participants | Eligibility; sources and methods of selection | Methods 2.1; 3.1 (attrition) |
-| **7** | Variables | Definitions of outcomes, exposure, predictors, confounders, effect modifiers; diagnostic criteria | Methods 2.2 (CMM4/CMM3), 2.3 (cataract surgery, AMD), 2.4 (CRP), 2.5 (covariates) |
-| **8** | Data sources/measurement | Source and measurement method per variable | Methods 2.2–2.5; `Supplementary_audit.md` S-B |
-| **9** | Bias | Potential sources of bias; how addressed | Methods 2.5 (collider/mediator avoidance), 3.6 (selection/IPC), 4.1 (self-report, surgery ≠ onset, access) |
-| **10** | Study size | Number of participants; how size determined | Methods 2.1 (secondary analysis; no power calculation); 3.1 (7,081→5,366; NHIS 17,613) |
-| **11** | Quantitative variables | How handled; category boundaries and rationale | Methods 2.4 (log2 CRP), 2.5 (age spline df 4), 2.6 (CMM as count and as categories), 3.5 |
-| **12** | Statistical methods | Methods incl. subgroup/interaction, **missing data**, non-standard methods; software | Methods 2.6 (Taylor design-based; two Holm families; FE + Hartung–Knapp; stratified bootstrap mediation; missing-data handling 3.6; R 4.3.3 / Python 3.10, seed 20261029) |
-| **13** | Participants (results) | Numbers at each stage; losses | Methods 3.1; `Supplementary_audit.md` S-H (stepwise exclusion) |
-| **14** | Descriptive data | Sample characteristics; **variance estimates / CIs where relevant** | Table 1; `sr2_design_diagnostics.csv`; S-B/S-C |
-| **15** | Outcome data | Event numbers per outcome | Table 1; 3.1 (events vs N) |
-| **16** | Main results | **Unadjusted and adjusted estimates with precision**; explain adjustment | Table 2 (family 1), Table 3 (family 2), Figure 2; Methods 3.2–3.3 |
-| **17** | Other analyses | Subgroup, interaction, **sensitivity** analyses | 3.4 (decomposition), 3.5 (age/dose/progressive/access/no-obesity), 3.6 (IPC), 3.7 (self-reported-hypertension harmonisation), objective AMD; Table 4; S-G/S-H/S-J |
-| **18** | Key results | Summary vs objectives | Discussion ¶1; Conclusions 4.2 |
-| **19** | Limitations | Direction/extent of bias, confounding, missing data, multiplicity, chance | 4.1 |
+| **4** | Study design | Key design elements | Methods — Design and samples |
+| **5** | Setting | Locations, dates, eligibility | Methods — Design and samples (NHANES 2005–2008; NHIS 2023; ≥ 40 / ≥ 45 years); Data availability |
+| **6** | Participants | Eligibility; sources and methods of selection | Methods — Design and samples; Results — Sample characteristics; Supplementary M2, Figure S1 |
+| **7** | Variables | Definitions of outcomes, exposure, predictors, confounders | Methods — Exposure, Outcomes, Covariates |
+| **8** | Data sources/measurement | Source and measurement method per variable | Methods — Exposure, Outcomes; Supplementary M3 |
+| **9** | Bias | Potential sources of bias; how addressed | Methods — Covariates, Statistical analysis; Discussion — limitations |
+| **10** | Study size | Number of participants; how size determined | Methods — Design and samples (secondary analysis; no power calculation); Results (6,031 and 17,613) |
+| **11** | Quantitative variables | How handled; category boundaries and rationale | Methods — Exposure (measured vs self-reported definitions), Covariates (age spline, 4 df), Statistical analysis |
+| **12** | Statistical methods | Methods incl. subgroup/interaction, **missing data**, non-standard methods; software | Methods — Statistical analysis (design-based Taylor variance, constraint tests, g-computation, 1,000-resample PSU bootstrap, ten-fold CV); Supplementary M3–M6; R 4.3.3 / Python 3.10, seed 20261110 |
+| **13** | Participants (results) | Numbers at each stage; losses | Results — Sample characteristics; Supplementary M2, Table S2, Figure S1 |
+| **14** | Descriptive data | Sample characteristics; **variance estimates / CIs where relevant** | Table 1; Supplementary Table S1 |
+| **15** | Outcome data | Event numbers per outcome | Table 1; Results (791 cataract events in NHANES; 4,059 in NHIS); Table 3 (events per cell) |
+| **16** | Main results | **Unadjusted and adjusted estimates with precision**; explain adjustment | Tables 2–4; Figure 1; Results |
+| **17** | Other analyses | Subgroup, interaction, **sensitivity** analyses | Results — Sensitivity analyses and secondary outcomes; Supplementary Results R1–R5, Tables S3–S9 |
+| **18** | Key results | Summary vs objectives | Discussion ¶1; Conclusion |
+| **19** | Limitations | Direction/extent of bias, confounding, missing data, multiplicity, chance | Discussion — limitations paragraph |
 | **20** | Interpretation | Overall direction with caution; vs other evidence | Discussion ¶2–4 |
-| **21** | Generalisability | External validity | 4.1–4.2 (US surveys; international replication needed) |
-| **22** | Funding | Sources of funding and role of funders | Declarations — Funding 【AUTHOR-SPECIFIC】 |
+| **21** | Generalisability | External validity | Discussion — final paragraph |
+| **22** | Funding | Sources of funding and role of funders | Declarations — Funding |
 
-**Notes.** (i) Prospective registration: this analysis was pre-specified in a frozen analysis plan (`admission_record.md`) but was not registered in a public trial registry; reported under Item 12 (statistical methods), not as a separate STROBE item. (ii) All effect estimates and CIs are design-based (Taylor linearisation) with degrees of freedom = design df less model rank (NHANES 22, NHIS 598); the delete-a-PSU jackknife was recomputed on the identical model/sample only as a variance concordance check (S-C). (iii) No numbers were hand-entered; every value in Tables 1–4 and Figures 1–3 is generated by the scripts mapped in `Supplementary_audit.md` S-A.
+**Notes.** (i) The analysis was pre-specified in a frozen analysis plan (28 October 2026) with dated amendments; it was not registered in a public trial registry and is reported under Item 12. (ii) All effect estimates and CIs are design-based (Taylor linearisation); design degrees of freedom are 31 (NHANES) and 607 (NHIS), and residual degrees of freedom for F tests are 20 and 596. (iii) No numbers were hand-entered; every value in Tables 1–4 and Figure 1 is generated by the scripts mapped in the repository README. (iv) The endpoint is a history of cataract surgery, not cataract incidence.

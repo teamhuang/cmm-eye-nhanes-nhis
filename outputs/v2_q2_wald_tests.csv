@@ -1,0 +1,13 @@
+"cohort","outcome","test","chi2","df","p"
+"NHANES","cataract","main_vs_saturated_no_interaction",0.882392988495587,4,0.927073130701763
+"NHANES","cataract","count_vs_main_equal_coefficients",38.4281155944657,2,4.52314722250835e-09
+"NHANES","cataract","count_vs_saturated",43.6585114832989,6,8.63894479291794e-08
+"NHANES","amd","main_vs_saturated_no_interaction",7.10621531992419,4,0.130380568136799
+"NHANES","amd","count_vs_main_equal_coefficients",0.666015563433162,2,0.716764616474896
+"NHANES","amd","count_vs_saturated",7.88363436574124,6,0.246753147271389
+"NHIS","cataract","main_vs_saturated_no_interaction",3.85678146668288,4,0.425735209903339
+"NHIS","cataract","count_vs_main_equal_coefficients",36.2221829874645,2,1.36286520256631e-08
+"NHIS","cataract","count_vs_saturated",41.9545598475557,6,1.87715094782445e-07
+"NHIS","amd","main_vs_saturated_no_interaction",1.78247367238579,4,0.775687294925182
+"NHIS","amd","count_vs_main_equal_coefficients",0.669371238908172,2,0.715563010084631
+"NHIS","amd","count_vs_saturated",2.36040429576419,6,0.883751859944902

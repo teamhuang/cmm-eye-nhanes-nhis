@@ -1,0 +1,27 @@
+"cohort","variable","value","lo","hi"
+"NHANES_S2","Age (weighted mean, y)",56.5779683737376,55.7621566117871,57.3937801356881
+"NHANES_S2","Male",47.5336528246242,NA,NA
+"NHANES_S2","Education level <HS",18.7222384749966,NA,NA
+"NHANES_S2","Education level HS",26.1242880715713,NA,NA
+"NHANES_S2","Education level >HS",55.1534734534321,NA,NA
+"NHANES_S2","diabetes",11.3822031006515,NA,NA
+"NHANES_S2","hypertension",22.0737391544427,NA,NA
+"NHANES_S2","obesity",36.3828518147858,NA,NA
+"NHANES_S2","cataract",9.9343711217686,NA,NA
+"NHANES_S2","amd",3.14026931252392,NA,NA
+"NHANES_S2","dyslipidemia (available-case)",42.3794047933589,NA,NA
+"NHANES_S2","dyslipidemia available n (unweighted)",5766,NA,NA
+"NHANES_S2","CRP median mg/dL (unweighted, available)",0.22,NA,NA
+"NHANES_S2","n (unweighted)",6031,NA,NA
+"NHIS","Age (weighted mean, y)",62.6685630401993,62.4517842935221,62.8853417868764
+"NHIS","Male",48.3967911150592,NA,NA
+"NHIS","Education level <HS",14.4820450063164,NA,NA
+"NHIS","Education level HS",38.8029614459263,NA,NA
+"NHIS","Education level >HS",46.7149935477573,NA,NA
+"NHIS","diabetes",15.8640458239006,NA,NA
+"NHIS","hypertension",49.4748840040022,NA,NA
+"NHIS","obesity",34.9460257422054,NA,NA
+"NHIS","cataract",18.6485639833002,NA,NA
+"NHIS","amd",3.30745484663447,NA,NA
+"NHIS","CRP median mg/dL (unweighted, available)",NA,NA,NA
+"NHIS","n (unweighted)",17613,NA,NA

@@ -1,8 +1,8 @@
-# Cardiometabolic multimorbidity and age-related eye disease (NHANES 2005–2008; NHIS 2023)
+# Cardiometabolic multimorbidity composition and history of cataract surgery (NHANES 2005–2008; NHIS 2023)
 
 Analysis code and result files for the manuscript:
 
-> **Cardiometabolic multimorbidity and age-related eye disease: cross-sectional analyses of two US national surveys**
+> **Cardiometabolic Multimorbidity Composition and History of Cataract Surgery: A Cross-Sectional Analysis of Two Nationally Representative US Surveys**
 > Jianhuang Huang, Jing Wang
 
 This repository contains every script needed to build the analytic files, fit the models and regenerate the tables, figures and audit values reported in the paper. It does **not** contain individual-level survey data; those are freely available from CDC/NCHS (see below).
@@ -11,9 +11,9 @@ This repository contains every script needed to build the analytic files, fit th
 
 ```
 scripts/   R and Python scripts (run order below)
-outputs/   result CSVs (sr_*.csv, sr2_*.csv) used for the manuscript
-figures/   Figure 1–3 as 600 dpi PNG and vector PDF
-docs/      pre-specified analysis plan, STROBE checklist, supplementary audit
+outputs/   result CSVs (sr_*.csv, sr2_*.csv, v2*.csv) used for the manuscript
+figures/   main and supplementary figures as 600 dpi PNG and vector PDF
+docs/      analysis plans and amendments, STROBE checklist, supplementary audit
 ```
 
 ## Data (not included)
@@ -30,54 +30,55 @@ Download the public-use files from CDC/NCHS and place them under `data/raw/`:
 
 - R 4.3.3 with `survey` 4.4.8 and `splines`.
 - Python 3.10 with `pandas`, `numpy`, `pyreadstat`, `matplotlib`.
-- Random seed for the mediation bootstrap: **20261029**.
+- Random seeds: **20261029** (original mediation bootstrap, scripts 11/14); **20261110** (all v2/v2r/v2t analyses, including the 1,000-resample PSU bootstrap).
 - The analysis was run on Windows. Because the project path contains non-ASCII characters, R wrote to an ASCII staging directory; each script defines `OUT` (output directory) and `RAW` (data directory) at the top. Set these two constants to your local paths before running.
 
-## Run order
+## Run order (current manuscript)
 
 ```
-01_build_dataset.py      -> NHANES analytic file (n = 5,366)
-06_build_nhis.py         -> NHIS 2023 harmonised file (n = 17,613)
-10_svyglm_all.R          -> primary, cross-survey, age, dose, sensitivity models
-13_audit_round2.R        -> design diagnostics, meta audit, Holm, decomposition, IPC
-14_boot_mediation_v2.R   -> stratified PSU bootstrap for the descriptive CRP analysis
-12_figures_svyglm.py     -> Figures 1–3
-15_build_bpq_selfhtn.py  -> self-reported-hypertension variable
-16_selfhtn_sensitivity.R -> measurement-harmonisation analysis
-17_ipc_likeforlike.R     -> like-for-like inverse-probability-of-completion analysis
-18_final_consistency.R   -> weighted Table 1, sample flow, JKn validation
-19_build_r5_corrected.py -> corrected worse-eye objective AMD; self-reported BMI
-20_r5_corrected_models.R -> corrected objective AMD and self-reported CMM3 models
+01_build_dataset.py        -> NHANES analytic file
+06_build_nhis.py           -> NHIS 2023 harmonised file (n = 17,613)
+23_build_extended.py       -> extended NHANES/NHIS files with all components
+24_audit_models.R          -> design diagnostics and audit models
+26_manuscript_v2_numbers.R -> v2 numbers (sample stability, cells, Wald tests, ladder)
+28_v2_reinforce_models.R   -> composition tests, within-count contrasts, bootstrap cells, CV
+29_v2_reinforce_build.py   -> assembly of v2r result files
+30_v2_std_cells_fix.R      -> g-computation correction for standardised cells (300 reps)
+31_v2_oof_pooled_metrics.R -> pooled out-of-fold metrics and design-aware ΔAUC
+32_v2_std_cells_boot1000.R -> 1,000-rep standardised cells/differences + stability
+33_v2_dauc_boot1000.R      -> 1,000-rep ΔAUC + stability
 ```
+
+Earlier scripts 01–21 document the original-submission and first re-analysis rounds and are retained for the audit trail.
 
 ## Script → manuscript item map
 
-A detailed map is in `docs/Supplementary_audit.md` (Section S-A). In brief:
-
-- Table 1: `18_final_consistency.R` (`sr2_table1_weighted.csv`)
-- Table 2 and Figure 2: `10_svyglm_all.R`, `14_boot_mediation_v2.R`
-- Table 3 and Figure 3: `10_svyglm_all.R`, `13_audit_round2.R`, `12_figures_svyglm.py`
-- Table 4: `10_svyglm_all.R`
-- Figure 1: `10_svyglm_all.R`, `19/20_r5_corrected_models`
-- Design/variance diagnostics: `13_audit_round2.R`, `18_final_consistency.R`
+- Table 1: `18_final_consistency.R`, `26_manuscript_v2_numbers.R` (`v2m_table1.csv`)
+- Table 2: `26_manuscript_v2_numbers.R` (`v2_q1_sample_stability.csv`, `v2_q2_wald_tests.csv`)
+- Table 3: `28_v2_reinforce_models.R`, `29_v2_reinforce_build.py` (`v2r_cells.csv`, `v2r_ors.csv`)
+- Table 4: `28_v2_reinforce_models.R` (`v2r_within_count_contrasts.csv`)
+- Figure 1 (BJO version): `32_v2_std_cells_boot1000.R` (`v2t_std_cells_1000.csv`)
+- Supplementary Table S6: `15_build_bpq_selfhtn.py`, `16_selfhtn_sensitivity.R`, `28_v2_reinforce_models.R`
+- Supplementary Tables S8/S9: `32_v2_std_cells_boot1000.R`, `33_v2_dauc_boot1000.R`, `28_v2_reinforce_models.R`
 
 ## Notes on key definitions
 
 - All models are survey-weighted (`survey::svyglm`, Taylor linearisation); weights are rescaled to mean 1.
-- The primary cross-survey adjustment set is age spline, sex, education and smoking; income is a NHANES-only sensitivity.
+- The primary cross-survey adjustment set is age spline, sex, education and smoking; race, income, insurance and eye examination are sensitivity rungs.
 - CMM3 = diabetes + hypertension + obesity (harmonised across surveys); CMM4 adds dyslipidaemia in NHANES.
 - Objective AMD uses worse-eye grading: any ARM = `OPDUARM >= 1`; late ARM = `OPDULARM = 1`.
 - NHIS eye-outcome questions are asked only from age 45; the NHANES sample is aged >= 40.
+- The endpoint is a **history of cataract surgery** (treated disease), not cataract incidence.
 
 ## Result files
 
-`outputs/` contains the exact CSVs used for the manuscript (including `sr2_meta_audit.csv`, `sr2_jackknife_validation.csv`, `sr2_ipc_likeforlike_t.csv`, `sr2_mediation_boot_summary.csv`, `sr2_r5_corrected_models.csv`). These allow the reported numbers to be checked without re-running the models.
+`outputs/` contains the exact CSVs used for the manuscript (including `v2_q*.csv`, `v2m_*.csv`, `v2q_*.csv`, `v2r_*.csv`, `v2t_*.csv`). These allow every reported number to be checked without re-running the models. The 1,000-replicate bootstrap outputs include the exact 300-versus-1,000 interval-stability comparison (`v2t_boot_stability.csv`, `v2t_dauc_stability.csv`).
 
 ## Citation
 
 If you use this code, please cite the manuscript and this repository:
 
-> Huang J, Wang J. Cardiometabolic multimorbidity and age-related eye disease: cross-sectional analyses of two US national surveys. GitHub repository, version v1.0.6. https://github.com/teamhuang/cmm-eye-nhanes-nhis
+> Huang J, Wang J. Cardiometabolic multimorbidity composition and history of cataract surgery: a cross-sectional analysis of two nationally representative US surveys. GitHub repository, version v1.0.7. https://github.com/teamhuang/cmm-eye-nhanes-nhis
 
 A versioned archive DOI (Zenodo) will be added if required by the journal.
 

@@ -1,0 +1,4 @@
+"definition","unweighted_ladder_pct","weighted_ladder_pct","unweighted_S2_pct","weighted_S2_pct"
+"HTN measured (SBP/DBP threshold)",26.1331562344347,22.078482344395,26.1150721273421,22.0737391544427
+"HTN self-told (BPQ020)",45.5752947036361,41.1305090415772,45.5933609958506,41.1342623447386
+"HTN treat-aware (three-condition max)",55.0556201228624,49.2943201526049,NA,NA

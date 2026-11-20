@@ -1,0 +1,8 @@
+step,n,cataract_n,amd_n,check_matches_S2
+interviewed aged 40+,7081,1057,289,
+examined (MEC),6797,989,273,
++ valid cataract-surgery history,6790,989,273,
++ valid self-reported AMD,6728,970,273,
++ education recorded (1-5),6718,969,273,
++ valid ever-smoking,6714,968,273,
++ complete CMM3 components (S2),6031,791,227,MATCH
