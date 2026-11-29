@@ -1,0 +1,17 @@
+2026-11-30T02:50:50+08:00
+Command: python analysis/scripts/34_v3_diq_build.py
+[read] DIQ_D.xpt: 9822 rows
+[read] DIQ_E.xpt: 9666 rows
+[info] DIQ pooled: 19488 rows
+[read] GHB_D.xpt: 6980 rows
+[read] GHB_E.xpt: 6917 rows
+[info] nhanes_ext.csv: 6031 rows
+[info] pills skip-pattern fix applied to 4667 told-negative respondents
+[write] H:\眼科论文\眼科2\analysis\output\nhanes_ext_diq.csv: 6031 rows; new cols: DIQ050, DID070, DID040, LBXGH, dur_yrs, insulin, pills, a1c65
+[info] S2-candidate rows: 6031
+        dur_yrs: non-missing 950 / 6031
+        insulin: non-missing 6031 / 6031
+        pills: non-missing 6031 / 6031
+        LBXGH: non-missing 5790 / 6031
+2026-11-30T02:50:51+08:00
+Exit status: 0

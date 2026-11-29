@@ -1,0 +1,49 @@
+2026-11-30T02:51:01+08:00
+Command: Rscript analysis/scripts/35_v3_extra_models.R
+During startup - Warning messages:
+1: Setting LC_COLLATE=C.UTF-8 failed 
+2: Setting LC_CTYPE=C.UTF-8 failed 
+3: Setting LC_MONETARY=C.UTF-8 failed 
+4: Setting LC_TIME=C.UTF-8 failed 
+[load] nhanes_ext_diq.csv: 6031 rows
+[info] S2 candidate n = 6031 (events = 791 ); manuscript S2 = 6031 (791)
+[info] identical-sample rungs n = 5790 
+
+=== A. Diabetes-definition ladder (CMM3 -> cataract) ===
+                      definition    n events diabetes_pct   OR   lo   hi      p
+                D told (primary) 5790    758         15.8 1.19 1.03 1.37 0.0182
+             D told + medication 5790    758         16.5 1.18 1.02 1.35 0.0261
+        D told + meds + A1C>=6.5 5790    758         20.4 1.15 1.01 1.32 0.0405
+ D laboratory (A1C>=6.5 or meds) 5790    758         19.2 1.15 1.01 1.31 0.0425
+
+[info] diabetics with duration: 950 ; events: 210 
+
+=== B1. Weighted surgery prevalence by diabetes duration (diabetics only) ===
+ band0  cataract         se
+  lt10 0.1495208 0.01625830
+ 10_19 0.2467193 0.03423019
+  ge20 0.3691455 0.04966776
+
+=== B2. Duration models ===
+                                        model       term    OR   lo   hi
+             main effects (D = told diabetes)   diabetes  2.23 1.72 2.90
+    duration bands replace D (vs no diabetes)  band0lt10  1.60 1.16 2.20
+    duration bands replace D (vs no diabetes) band010_19  2.89 1.89 4.42
+    duration bands replace D (vs no diabetes)  band0ge20  3.55 2.08 6.06
+           within diabetics (reference <10 y) bandw10_19  1.79 1.24 2.59
+           within diabetics (reference <10 y)  bandwge20  2.23 1.15 4.34
+            Wald test, duration bands (m_dur)      band0 16.10 3.00   NA
+ Wald test, duration bands (m_dbw, diabetics)       band  6.47 2.00   NA
+        p
+ 3.16e-06
+ 6.06e-03
+ 5.13e-05
+ 9.95e-05
+ 3.45e-03
+ 1.99e-02
+ 2.45e-05
+ 6.46e-03
+
+[done] outputs written to C:/ops2/output 
+2026-11-30T02:51:03+08:00
+Exit status: 0

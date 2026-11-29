@@ -1,0 +1,7 @@
+"covariate","mean_completers","mean_ipw_combined","SMD"
+"age",56.578,57.226,0.054
+"male",0.475,0.47,-0.011
+"race4NH White",0.764,0.754,-0.022
+"race4NH Black",0.101,0.106,0.016
+"race4Other",0.048,0.052,0.02
+"cycle7",0.508,0.507,-0.002

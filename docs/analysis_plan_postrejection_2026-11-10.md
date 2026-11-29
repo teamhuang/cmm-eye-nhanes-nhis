@@ -361,3 +361,52 @@ resulting changes after the runs (file-write time of this append).
    exploratory labelling. The audit report §十 records the Q1 revision and the remaining
    pre-submission items (STROBE line-by-line check, Figure 1–3 redraw with 1,000-rep
    intervals, repository v1.0.7 push, journal formatting).
+
+=============================================================
+
+## Amendment F — 2026-11-30, appended AFTER the v9 sensitivity and reporting runs (post hoc)
+
+**Trigger.** A final submission-readiness audit identified three reporting/reproducibility
+needs: (i) make the diabetes-definition, diabetes-duration, completion-weighting,
+blood-pressure-definition and joint-exposure-definition analyses traceable to dated
+scripts and outputs; (ii) provide crude versus adjusted estimates for STROBE item 16;
+and (iii) archive scripts 34–46, the aggregate result files and execution logs in a new
+public release. This amendment is a registrar note appended after those runs; it does
+not create a new confirmatory hypothesis and no earlier point estimate is changed.
+
+1. **Analysis/data-build scripts.** `34_v3_diq_build.py` and `35_v3_extra_models.R`
+   generate the diabetes-definition ladder and diabetes-duration analyses;
+   `37_v4_bp_merge.py` and `36_v4_checks.R` generate the BP audit, direct component
+   contrasts, duration trend and IPW diagnostics; `39_v5_joint_bp_build.py` and
+   `40_v5_models.R` generate the routine-reading and joint-definition sensitivity
+   analyses; `42_v6_joint_contrasts.R` generates direct coefficient contrasts under
+   the three joint exposure definitions; and `46_v8_crude_or.R` generates the crude
+   versus adjusted estimates. Aggregate outputs are prefixed `sr3_` through `sr8_`.
+   No `sr7_` output is claimed.
+
+2. **Document utilities.** Scripts `38_v4_text_patch.py`, `41_v5_text_patch.py`,
+   `43_v6_text_patch.py` and `44_v7_text_patch.py` perform exact-string manuscript edits
+   for historical versions. `45_v7_cross_validation.py` is a historical v7
+   cross-reference checker. They are document utilities, not statistical analyses, and
+   were not rerun against v9. In particular, script 41 is not a model-fitting script.
+
+3. **Dated reproducibility rerun.** The eight analysis/data-build scripts above were
+   rerun on 2026-11-30 from 02:50:50 to 02:51:25 (UTC+08:00) using R 4.3.3, survey
+   4.4.8, Python 3.10.5, pandas 2.2.2, numpy, pyreadstat 1.3.6 and matplotlib. Every
+   command returned exit status 0. Logs and session information are archived under
+   `logs/v9_rerun_20261130T025042/`. Before the rerun, output files were backed up;
+   all 14 regenerated data/result files (including three intermediate NHANES analytic
+   files) were byte-for-byte identical to the pre-run versions. The public archive
+   includes aggregate `sr3_*`–`sr8_*` result files but does not redistribute the
+   participant-level intermediate files.
+
+4. **Reporting corrections.** Table S9 Panel B is explicitly labelled as component-only
+   mutual adjustment without demographic covariates, because its comparison column
+   adds those covariates. The v9 manuscript, supplement, cover letter and STROBE
+   checklist are updated to identify the actual release only after the new tag and
+   GitHub Release have been verified. The two surveys are described as triangulation,
+   not independent external validation.
+
+5. **Status.** The analyses are post hoc exploratory sensitivity/reporting analyses;
+   crude estimates are descriptive. Amendment F does not alter the primary
+   count-versus-composition inference or the decision rule frozen in Section 6.

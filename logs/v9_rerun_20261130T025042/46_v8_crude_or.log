@@ -1,0 +1,47 @@
+2026-11-30T02:51:23+08:00
+Command: Rscript analysis/scripts/46_v8_crude_or.R
+During startup - Warning messages:
+1: Setting LC_COLLATE=C.UTF-8 failed 
+2: Setting LC_CTYPE=C.UTF-8 failed 
+3: Setting LC_MONETARY=C.UTF-8 failed 
+4: Setting LC_TIME=C.UTF-8 failed 
+
+=== Crude vs adjusted estimates (STROBE item 16) ===
+    survey                            model     exposure     n events   OR   lo
+ NHANES S2            crude (no covariates)         CMM3  6031    791 1.39 1.26
+ NHANES S2 mutually adjusted, no covariates     diabetes  6031    791 3.01 2.39
+ NHANES S2 mutually adjusted, no covariates hypertension  6031    791 1.96 1.59
+ NHANES S2 mutually adjusted, no covariates      obesity  6031    791 0.58 0.48
+ NHANES S2               adjusted (primary)         CMM3  6031    791 1.19 1.04
+ NHANES S2               adjusted (primary)     diabetes  6031    791 2.23 1.72
+ NHANES S2               adjusted (primary) hypertension  6031    791 0.97 0.73
+ NHANES S2               adjusted (primary)      obesity  6031    791 0.88 0.70
+ NHIS 2023            crude (no covariates)         CMM3 17613   4059 1.38 1.33
+ NHIS 2023 mutually adjusted, no covariates     diabetes 17613   4059 1.91 1.70
+ NHIS 2023 mutually adjusted, no covariates hypertension 17613   4059 2.26 2.06
+ NHIS 2023 mutually adjusted, no covariates      obesity 17613   4059 0.63 0.57
+ NHIS 2023               adjusted (primary)         CMM3 17613   4059 1.35 1.27
+ NHIS 2023               adjusted (primary)     diabetes 17613   4059 1.89 1.65
+ NHIS 2023               adjusted (primary) hypertension 17613   4059 1.25 1.12
+ NHIS 2023               adjusted (primary)      obesity 17613   4059 1.09 0.98
+   hi        p
+ 1.53 8.11e-08
+ 3.80 1.70e-10
+ 2.41 2.98e-07
+ 0.70 1.70e-06
+ 1.36 1.57e-02
+ 2.90 3.16e-06
+ 1.28 8.03e-01
+ 1.12 2.79e-01
+ 1.44 5.06e-43
+ 2.13 1.22e-26
+ 2.47 4.56e-58
+ 0.68 1.35e-23
+ 1.43 9.68e-22
+ 2.16 2.10e-19
+ 1.40 6.62e-05
+ 1.22 1.17e-01
+
+[done]
+2026-11-30T02:51:25+08:00
+Exit status: 0

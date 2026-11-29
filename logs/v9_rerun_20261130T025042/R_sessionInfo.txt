@@ -1,0 +1,24 @@
+R version 4.3.3 (2024-02-29 ucrt)
+Platform: x86_64-w64-mingw32/x64 (64-bit)
+Running under: Windows 10 x64 (build 19045)
+
+Matrix products: default
+
+
+locale:
+[1] C
+system code page: 65001
+
+time zone: Asia/Shanghai
+tzcode source: internal
+
+attached base packages:
+[1] grid      stats     graphics  grDevices utils     datasets  methods  
+[8] base     
+
+other attached packages:
+[1] survey_4.4-8   survival_3.5-8 Matrix_1.6-1  
+
+loaded via a namespace (and not attached):
+[1] compiler_4.3.3 tools_4.3.3    DBI_1.2.3      Rcpp_1.1.1-1.1 splines_4.3.3 
+[6] lattice_0.22-5 mitools_2.4   

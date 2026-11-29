@@ -1,0 +1,25 @@
+2026-11-30T02:51:21+08:00
+Command: Rscript analysis/scripts/40_v5_models.R
+During startup - Warning messages:
+1: Setting LC_COLLATE=C.UTF-8 failed 
+2: Setting LC_CTYPE=C.UTF-8 failed 
+3: Setting LC_MONETARY=C.UTF-8 failed 
+4: Setting LC_TIME=C.UTF-8 failed 
+[load] 6031 rows
+
+=== A. Routine-readings (1-3) vs primary (2-4) ===
+SY1 valid & SY2-3 both invalid: 24 
+identical-sample n: 6014 ; HTN prevalence primary: 26 %; 1-3 readings: 27.4 %
+             definition   OR   lo   hi      p
+ primary (readings 2-4) 1.19 1.04 1.37 0.0124
+   routine readings 1-3 1.20 1.04 1.37 0.0147
+
+=== B. Joint exposure-definition sensitivity (identical sample n = 5784 ) ===
+                      definition D_pct H_pct   OR   lo   hi      p
+ primary (told D + measured HTN)  15.7  25.7 1.19 1.03 1.37 0.0176
+    laboratory D + self-told HTN  20.3  45.4 1.21 1.04 1.40 0.0135
+  laboratory D + treat-aware HTN  20.3  54.8 1.20 1.04 1.40 0.0178
+
+[done]
+2026-11-30T02:51:22+08:00
+Exit status: 0

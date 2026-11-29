@@ -1,0 +1,2 @@
+"n_examined","n_complete","weight_median_noncompleters","weight_p95_noncompleters","weight_max","trim_cut","ESS_completers","ESS_ipw_fullbase"
+6797,6031,1.16,1.28,1.28,1.28,3688,6777

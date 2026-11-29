@@ -1,0 +1,4 @@
+"definition","D_pct","H_pct","OR","lo","hi","p"
+"primary (told D + measured HTN)",15.7,25.7,1.19,1.03,1.37,0.0176
+"laboratory D + self-told HTN",20.3,45.4,1.21,1.04,1.4,0.0135
+"laboratory D + treat-aware HTN",20.3,54.8,1.2,1.04,1.4,0.0178

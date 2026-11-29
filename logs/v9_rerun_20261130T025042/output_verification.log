@@ -1,0 +1,43 @@
+nhanes_ext_diq.csv: bytes_identical=True; dataframe_identical=True; rows=6031, cols=68
+  baseline_sha256=5950c50af2d595c7aa34991fc9892088a3fd21987f0d7a649a2ab18132d6d845
+  rerun_sha256=5950c50af2d595c7aa34991fc9892088a3fd21987f0d7a649a2ab18132d6d845
+nhanes_ext_diq_bp.csv: bytes_identical=True; dataframe_identical=True; rows=6031, cols=76
+  baseline_sha256=8931062cc30f1c0232a9674acd4879de20ae6de5d2fa75f935c648deb7a0db9d
+  rerun_sha256=8931062cc30f1c0232a9674acd4879de20ae6de5d2fa75f935c648deb7a0db9d
+nhanes_ext_diq_joint.csv: bytes_identical=True; dataframe_identical=True; rows=6031, cols=78
+  baseline_sha256=1384a521042d09e08ea6c6fb380a64dfe784bd35ff6b83784e12571b0ea59b2b
+  rerun_sha256=1384a521042d09e08ea6c6fb380a64dfe784bd35ff6b83784e12571b0ea59b2b
+sr3_diabetes_definition_ladder.csv: bytes_identical=True; dataframe_identical=True; rows=4, cols=8
+  baseline_sha256=8126c059bf4edf59ec287886618301b13f7523a26f365d2f5fde52cdc939c0ce
+  rerun_sha256=8126c059bf4edf59ec287886618301b13f7523a26f365d2f5fde52cdc939c0ce
+sr3_duration_analysis.csv: bytes_identical=True; dataframe_identical=True; rows=8, cols=6
+  baseline_sha256=21486e9bb8865663c0fd93db4367e40fe8391b7ce3d133e9e4ffef70c4fe5287
+  rerun_sha256=21486e9bb8865663c0fd93db4367e40fe8391b7ce3d133e9e4ffef70c4fe5287
+sr4_bp_audit.csv: bytes_identical=True; dataframe_identical=True; rows=3, cols=6
+  baseline_sha256=5f259910739c82fdf3c6437dd1e0da836aa2f1b665dcbc14bd026685ad518f6e
+  rerun_sha256=5f259910739c82fdf3c6437dd1e0da836aa2f1b665dcbc14bd026685ad518f6e
+sr4_component_contrasts.csv: bytes_identical=True; dataframe_identical=True; rows=4, cols=9
+  baseline_sha256=e61e183d3d189c8e9fcfa7a82da44bceb4d90219732c788f74310833c946c8b8
+  rerun_sha256=e61e183d3d189c8e9fcfa7a82da44bceb4d90219732c788f74310833c946c8b8
+sr4_duration_trend.csv: bytes_identical=True; dataframe_identical=True; rows=1, cols=5
+  baseline_sha256=df374c32892c2bd47d0b561623a4a00c851d3081ae6f00d0d968c5f2e6bcf29d
+  rerun_sha256=df374c32892c2bd47d0b561623a4a00c851d3081ae6f00d0d968c5f2e6bcf29d
+sr4_ipw_balance.csv: bytes_identical=True; dataframe_identical=True; rows=6, cols=4
+  baseline_sha256=a40d85e45d33779068142456eb19cfe197f84c02dd2d6cfe3b440b2653780d05
+  rerun_sha256=a40d85e45d33779068142456eb19cfe197f84c02dd2d6cfe3b440b2653780d05
+sr4_ipw_diagnostics.csv: bytes_identical=True; dataframe_identical=True; rows=1, cols=8
+  baseline_sha256=0aa4e4300aaf2484445e8d262b01455ccdf81b96b9daa8399f417bb38a9f8c07
+  rerun_sha256=0aa4e4300aaf2484445e8d262b01455ccdf81b96b9daa8399f417bb38a9f8c07
+sr5_bp_routine_readings.csv: bytes_identical=True; dataframe_identical=True; rows=2, cols=5
+  baseline_sha256=62370f7dee12e65a827b561fe412592a60808fca4e5fcacf6554f3d1c89bf8fd
+  rerun_sha256=62370f7dee12e65a827b561fe412592a60808fca4e5fcacf6554f3d1c89bf8fd
+sr5_joint_definitions.csv: bytes_identical=True; dataframe_identical=True; rows=3, cols=7
+  baseline_sha256=8416aab6cd8dd21b3fe7e0970b614831096caae69410c13dc262496bb5feb0f7
+  rerun_sha256=8416aab6cd8dd21b3fe7e0970b614831096caae69410c13dc262496bb5feb0f7
+sr6_joint_contrasts.csv: bytes_identical=True; dataframe_identical=True; rows=6, cols=10
+  baseline_sha256=a240ef5a66feaeb34989b386decd6d0047f2bda659340eb96abe4fb3e40b3615
+  rerun_sha256=a240ef5a66feaeb34989b386decd6d0047f2bda659340eb96abe4fb3e40b3615
+sr8_crude_adjusted.csv: bytes_identical=True; dataframe_identical=True; rows=16, cols=9
+  baseline_sha256=11fc141a35f6fc4bbde2ba3942f10fae86b3e684ac11103e4e8a6afa3af622cc
+  rerun_sha256=11fc141a35f6fc4bbde2ba3942f10fae86b3e684ac11103e4e8a6afa3af622cc
+SUMMARY: 14/14 byte-identical; 14/14 dataframe-identical

@@ -1,0 +1,11 @@
+2026-11-30T02:51:20+08:00
+Command: python analysis/scripts/39_v5_joint_bp_build.py
+[read] BPQ_D.xpt: BPQ020 = Ever told you had high blood pressure; BPQ040A = Taking prescription for hypertension
+[read] BPQ_E.xpt: BPQ020 = Ever told you had high blood pressure; BPQ040A = Taking prescription for hypertension
+[info] BPQ040A skip-pattern fix applied to 3278 told-negative respondents
+[write] nhanes_ext_diq_joint.csv: 6031 rows
+[info] BPQ020 non-missing 6031, BPQ040A non-missing 6025
+[info] BPQ020==1 (told HTN): 2747 of S2-candidate 6031
+[info] BPQ040A==1 (BP medication): 2476
+2026-11-30T02:51:21+08:00
+Exit status: 0

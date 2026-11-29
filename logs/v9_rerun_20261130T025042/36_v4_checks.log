@@ -1,0 +1,50 @@
+2026-11-30T02:51:09+08:00
+Command: Rscript analysis/scripts/36_v4_checks.R
+During startup - Warning messages:
+1: Setting LC_COLLATE=C.UTF-8 failed 
+2: Setting LC_CTYPE=C.UTF-8 failed 
+3: Setting LC_MONETARY=C.UTF-8 failed 
+4: Setting LC_TIME=C.UTF-8 failed 
+[S2] n = 6031 events = 791 
+[NHIS] n = 17613 events = 4059 
+
+=== A. Direct coefficient-difference tests (mutually adjusted main-effects model) ===
+    survey        contrast OR_ratio   lo   hi    F1 df1 df2        p
+ NHANES S2 beta_D - beta_H     2.31 1.59 3.36 21.77   1  20 1.49e-04
+ NHANES S2 beta_D - beta_O     2.53 1.78 3.60 30.30   1  20 2.18e-05
+ NHIS 2023 beta_D - beta_H     1.51 1.25 1.81 19.25   1 596 1.36e-05
+ NHIS 2023 beta_D - beta_O     1.73 1.44 2.08 34.42   1 596 7.36e-09
+
+=== B. Duration ordinal trend (age-adjusted, within diabetics) ===
+                                                   model   OR   lo   hi      p
+ ordinal duration score within diabetics (per band step) 1.53 1.13 2.08 0.0086
+
+=== C. IPW diagnostics ===
+ n_examined n_complete weight_median_noncompleters weight_p95_noncompleters
+       6797       6031                        1.16                     1.28
+ weight_max trim_cut ESS_completers ESS_ipw_fullbase
+       1.28     1.28           3688             6777
+     covariate mean_completers mean_ipw_combined    SMD
+           age          56.578            57.226  0.054
+          male           0.475             0.470 -0.011
+ race4NH White           0.764             0.754 -0.022
+ race4NH Black           0.101             0.106  0.016
+    race4Other           0.048             0.052  0.020
+        cycle7           0.508             0.507 -0.002
+
+=== D. BP reading-selection audit ===
+only-first-reading valid (SY1 valid, SY2-4 all invalid): 0 
+agreement primary vs all-readings (both computable): 
+       all
+primary    0    1
+      0 4344  112
+      1   39 1536
+prevalence: primary 26.1 %; all-readings 27.3 %
+                                definition    n   OR   lo   hi      p
+ primary (mean BPXSY2-4), identical sample 6031 1.19 1.04 1.36 0.0157
+  all available readings, identical sample 6031 1.19 1.02 1.37 0.0242
+           all available readings, full S2 6031 1.19 1.02 1.37 0.0242
+
+[done]
+2026-11-30T02:51:11+08:00
+Exit status: 0

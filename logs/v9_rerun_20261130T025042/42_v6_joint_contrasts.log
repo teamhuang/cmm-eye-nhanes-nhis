@@ -1,0 +1,29 @@
+2026-11-30T02:51:22+08:00
+Command: Rscript analysis/scripts/42_v6_joint_contrasts.R
+During startup - Warning messages:
+1: Setting LC_COLLATE=C.UTF-8 failed 
+2: Setting LC_CTYPE=C.UTF-8 failed 
+3: Setting LC_MONETARY=C.UTF-8 failed 
+4: Setting LC_TIME=C.UTF-8 failed 
+[load] 6031 rows
+[info] joint identical sample n = 5784 ; events = 756 
+
+=== Joint-definition component-contrast tests ===
+    survey                      definition        contrast OR_ratio   lo   hi
+ NHANES S2 primary (told D + measured HTN) beta_D - beta_H     2.38 1.64 3.45
+ NHANES S2 primary (told D + measured HTN) beta_D - beta_O     2.51 1.78 3.53
+ NHANES S2    laboratory D + self-told HTN beta_D - beta_H     1.52 1.15 2.00
+ NHANES S2    laboratory D + self-told HTN beta_D - beta_O     2.06 1.51 2.82
+ NHANES S2  laboratory D + treat-aware HTN beta_D - beta_H     1.59 1.15 2.20
+ NHANES S2  laboratory D + treat-aware HTN beta_D - beta_O     2.07 1.51 2.84
+    F1 df1 df2        p
+ 23.49   1  20 9.79e-05
+ 31.49   1  20 1.71e-05
+ 10.01   1  20 4.89e-03
+ 23.30   1  20 1.02e-04
+  8.99   1  20 7.09e-03
+ 23.06   1  20 1.09e-04
+
+[done]
+2026-11-30T02:51:23+08:00
+Exit status: 0

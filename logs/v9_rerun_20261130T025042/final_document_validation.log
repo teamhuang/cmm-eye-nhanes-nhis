@@ -1,0 +1,11 @@
+眼科2_v9_main.md: tables=5 (expected 5); figures=3 (expected 3)
+Supplementary_Information_v9.md: tables=9 (expected 9); figures=2 (expected 2)
+眼科2_v9_main.md: v1.0.8 present; no stale release statement
+Supplementary_Information_v9.md: v1.0.8 present; no stale release statement
+Cover_Letter_v9.md: v1.0.8 present; no stale release statement
+STROBE_checklist_v9.md: v1.0.8 present; no stale release statement
+SI cited source CSVs present: 17/17
+Archived scripts: 47; numeric range 00–46; contiguous=True
+Archive document and aggregate-output identity: checked
+Participant-level NHANES intermediates in repository: none
+VALIDATION: PASS

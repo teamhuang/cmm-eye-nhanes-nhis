@@ -1,0 +1,7 @@
+2026-11-30T02:51:09+08:00
+Command: python analysis/scripts/37_v4_bp_merge.py
+[info] BPX pooled: 19712 rows
+[check] rebuilt primary definition agrees with stored 'hypertension' on 6031/6031 rows
+[write] H:\眼科论文\眼科2\analysis\output\nhanes_ext_diq_bp.csv: 6031 rows
+2026-11-30T02:51:09+08:00
+Exit status: 0
