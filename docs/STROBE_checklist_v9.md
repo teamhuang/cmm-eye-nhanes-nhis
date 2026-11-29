@@ -1,7 +1,7 @@
 # STROBE Statement — Checklist of items for cross-sectional studies (v9 manuscript)
 
-**Title:** Diabetes is the predominant component of the cardiometabolic-multimorbidity association with cataract-surgery history: a direct test of the equal-per-condition assumption in two US national surveys
-**Reporting guideline:** STROBE cross-sectional studies (von Elm et al., Lancet 2007, ref. [13])
+**Title:** Diabetes is the predominant component of the three-condition cardiometabolic multimorbidity association with cataract-surgery history: a direct test of the equal-per-condition assumption in two US national surveys
+**Reporting guideline:** STROBE cross-sectional studies (von Elm et al., Lancet 2007, ref. [1])
 
 | Item | Recommendation | Location in manuscript |
 |---|---|---|
@@ -20,12 +20,12 @@
 | 9 | Bias | Methods 4.5 (selection weighting and diagnostics), 2.5(d); Limitations (Discussion) |
 | 10 | Study size | Methods 4.1 (n = 6,031; n = 17,613; events reported per estimate); no formal sample-size calculation (stated) |
 | 11 | Quantitative variables: handling in analyses | Methods 4.2 (definitions), 4.4 (age spline 4 df; education 3 levels), 4.5 |
-| 12 | Statistical methods: (a) description; (b) subgroups/interactions; (c) missing data; (d) loss to follow-up; (e) weighting | Methods 4.5 (design-based estimation, constraint tests, contrasts, g-computation, cross-validation); **complete cases per analytic sample, no imputation (Methods 4.1)**; 4.1 provenance; 2.5(d) IPW; Supplementary Table S7; **Statistical reporting** paragraph (two-sided, α = 0.05, Holm families) |
+| 12 | Statistical methods: (a) description; (b) subgroups/interactions; (c) missing data; (d) loss to follow-up; (e) weighting | Methods 4.5 (design-based estimation, constraint tests, contrasts, g-computation, cross-validation); complete cases per analytic sample and no imputation (Methods 4.1); 4.1 provenance; 2.5(d) IPW; Supplementary Table S7; Statistical reporting paragraph (two-sided, α = 0.05, Holm families) |
 | **Results** | | |
 | 13 | Participants: numbers at each stage, flow diagram | Section 2.1; Figure S1 |
 | 14 | Descriptive data: characteristics | Table 1 (survey-weighted) |
 | 15 | Outcome numbers / summary data per category | Tables 2–5; Table 3 (combination cells with n and events) |
-| 16 | (a) Unadjusted and adjusted estimates; (b) confounding; (c) cohort/follow-up items n/a | Table 2 (count + constraints); Table 4 (contrasts); **crude vs adjusted survey-weighted estimates in Supplementary Table S9**; SES/access ladder Supplementary Table S4; E-values (Discussion) |
+| 16 | (a) Unadjusted and adjusted estimates for cataract-surgery history; (b) confounding; (c) cohort/follow-up items n/a | Table 2 (count + constraints); Table 4 (contrasts); crude vs adjusted cataract-surgery estimates in Supplementary Table S9; SES/access ladder Supplementary Table S4; E-values (Discussion) |
 | 17 | Report categories of outcomes/exposures | Table 3 (eight compositions); Table 5 (hypertension-definition ladder); Supplementary Table S5 (diabetes ladder) |
 | 18 | Other analyses | Sections 2.4–2.6 (standardised prevalences, prediction and anchors); Supplementary Tables S1–S3 and S8 |
 | **Discussion** | | |
@@ -36,4 +36,4 @@
 | **Other** | | |
 | 23 | Funding | Declarations (no specific funding) |
 | 24 | Conflicts of interest | Declarations (none declared) |
-| 25 | Accessibility: protocol, raw data, code | Declarations (Data availability; Code availability: public release v1.0.8 dated 30 November 2026 contains the complete script sequence 00–46, plan with Amendments A–F, aggregate outputs `sr3*`–`sr8*`, v9 documents and execution logs; https://github.com/teamhuang/cmm-eye-nhanes-nhis/releases/tag/v1.0.8) |
+| 25 | Accessibility: protocol, raw data, code | Declarations (Data availability; Code availability: https://github.com/teamhuang/cmm-eye-nhanes-nhis) |

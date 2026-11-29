@@ -1,0 +1,39 @@
+Final v1.0.9 submission-package validation
+Validation completed: 2026-11-30 04:36:13 (UTC+08:00)
+Validation type: document, archive and figure-render checks; no statistical analysis rerun
+
+Main manuscript:
+- Figures 1–3 and Tables 1–5 are present in appearance order without gaps.
+- All five Markdown image references resolve within the repository.
+- References are numbered 1–25 and first appear in citation order 1–25.
+- No bold body text was found; bold is limited to titles, figure/table/panel titles and section labels.
+- Main-text figures and tables are placed at the end of the manuscript.
+
+Supplementary Information:
+- Figures S1–S2 and Tables S1–S9 are present in appearance order without gaps.
+- Panel sequences are complete within each table.
+- Both Markdown image references resolve within the repository.
+- The file contains supplementary figures and tables only; no standalone Methods or notes section is present.
+- Table S9 Panel B explicitly identifies component-only mutual adjustment without demographic covariates.
+
+DOCX/PDF:
+- Main DOCX: 159 paragraphs, 5 tables, 3 drawings, 3 embedded media files; PASS.
+- Supplementary DOCX: 73 paragraphs, 28 Markdown tables rendered as Word tables, 2 drawings, 2 embedded media files; PASS.
+- Main PDF: 25 pages; Supplementary PDF: 11 pages.
+- DOCX embedded figure hashes match the archived final PNG files.
+- Visual inspection of main pages 1 and 21–25 and Supplementary pages 1–3 and 10–11 found no apparent clipping.
+
+Repository:
+- Scripts 00–46 are present and contiguous (47 scripts).
+- Aggregate outputs present: sr3 (2), sr4 (5), sr5 (2), sr6 (1), sr8 (1); no sr7 output is claimed.
+- Amendment F remains in the dated analysis plan.
+- Participant-level survey data and analytic intermediates are not included.
+- Suggested-reviewer placeholders remain for author completion.
+
+Figure reproduction:
+- Figure 2, Figure 1, Figure 3 and Supplementary Figure S2 were regenerated in an isolated temporary repository structure.
+- All regenerated PNGs were pixel-identical to the archived PNGs.
+- All regenerated PDFs had identical page geometry to the archived PDFs.
+- Figure 2 reproduced from outputs/v2t_std_cells_1000.csv using figures/make_standardised_prevalence.py.
+
+VALIDATION: PASS
